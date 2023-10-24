@@ -4,3 +4,10 @@ Pre-Requisites & Decisions:
 - [ ] location for server (linux box or start on PC?)
 - [ ] what sort of container/VM?
 - [ ] vanilla or modded?
+
+
+FTB server installers:  https://www.feed-the-beast.com/modpacks/server-files
+
+Direwolf20:
+- Pack ID: 119
+- Latest Version (as of 24Oct23): 6945
