@@ -6,6 +6,7 @@ cd to that folder and execute the server download:  eg:  curl -JLO "https://api.
 remove unwanted mods by appending <.disabled> to file names in the /mods folder on both server and client:
 * cyclic
 * growthcraft
+* suchigocrafting
 
 start the server then stop it (creates the default server.properties file):   ./start.sh    stop
 replace/edit server.properties file (copy from previous version:   cp ../direwolfxxx/server.properties .
